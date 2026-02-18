@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    
+</head>
+<body>
+    <header class="fixed top-0 w-full z-10">
+        <nav class="bg-blue-800 p-4">
+            <ul class="flex space-x-4 justify-center">
+                <li><a href="#" class="text-white">Home</a></li>
+                <li><a href="#" class="text-white">About</a></li>
+                <li><a href="#" class="text-white">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="bg-gray-600 p-8 mt-14">
+        <div class="container mx-auto bg-gray-300 p-4 mt-40 rounded min-h-100">
+            <div class="flex justify-center bg-red-600 p-4 rounded">
+                <h1 class="text-gray-300 text-4xl font-extrabold italic">To do List</h1>
+            </div>
+            <div class="bg-green-600 flex p-4 rounded">
+                <input type="text" placeholder="Add todo ..." class="bg-white w-full p-2 mr-2 rounded">
+                <input type="date" placeholder="Add new task" class="bg-white w-full p-2 mr-2 rounded">
+                <div>
+                    <button class="bg-blue-500 text-white px-4 py-2 rounded">+</button>
+                </div>    
+            </div>
+            <div class="bg-yellow-600 flex justify-around p-4 mb-4">
+                <button class="bg-blue-500 text-white px-4 py-2 rounded">Filter</button>
+                <button class="bg-blue-500 text-white px-4 py-2 rounded">Delete All</button>
+            </div>
+            <div class="bg-blue-600 p-4 rounded mb-4">
+            </div>
+        </div>
+            
+        
+    </section>
+
+    <footer class="bg-gray-800 p-4 mt-4 fixed bottom-0 w-full">
+        <p class="text-center text-white">&copy; 2024 My Website</p>
+    </footer>
+</body>
+</html>
